@@ -1,10 +1,13 @@
 # Event Ticket Booking System
 
-[![CI](https://github.com/vanillabear2307/assesment/actions/workflows/ci.yml/badge.svg)](https://github.com/vanillabear2307/assesment/actions/workflows/ci.yml)
+[![CI](https://github.com/vanillabear2307/event-ticket-booking/actions/workflows/ci.yml/badge.svg)](https://github.com/vanillabear2307/event-ticket-booking/actions/workflows/ci.yml)
+![Tests](https://img.shields.io/badge/Tests-91%20Passing%20(64%20API%20%2B%2027%20UI)-brightgreen)
+![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178C6)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16-336791)
 
 **Live Demo:** [https://assesment-eight-roan.vercel.app/login](https://assesment-eight-roan.vercel.app/login)
 
-A full-stack **Event Ticket Booking System** built with **Node.js, TypeScript, Express, PostgreSQL, React, and Tailwind CSS** using strict **Red–Green–Refactor Test-Driven Development (TDD)**.
+A full-stack **Event Ticket Booking System** built with **Node.js, TypeScript, Express, PostgreSQL, React, and Tailwind CSS** using strict **Red–Green–Refactor Test-Driven Development (TDD)** — backed by **91 automated tests** (64 Vitest/Supertest API & concurrency integration tests + 27 React Testing Library frontend tests) running on every push via GitHub Actions CI/CD.
 
 ---
 
